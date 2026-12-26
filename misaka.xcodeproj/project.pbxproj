@@ -212,6 +212,7 @@
 		3DA1F0212B51F00200EF01D /* ImageSaver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DA1F0202B51F00200EF01D /* ImageSaver.swift */; };
 		3DA2B0052F10A00300EF01C /* exploit.m in Sources */ = {isa = PBXBuildFile; fileRef = 3DA2B0022F10A00300EF01C /* exploit.m */; };
 		3DA2B0062F10A00300EF01C /* kfs.m in Sources */ = {isa = PBXBuildFile; fileRef = 3DA2B0042F10A00300EF01C /* kfs.m */; };
+		3DA2B1032F10A00300EF01C /* terminus_backend.m in Sources */ = {isa = PBXBuildFile; fileRef = 3DA2B1022F10A00300EF01C /* terminus_backend.m */; };
 		3DA2B00A2F10A00300EF01C /* KRWExploitManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DA2B0082F10A00300EF01C /* KRWExploitManager.swift */; };
 		3DA2B00B2F10A00300EF01C /* KRWKFSManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DA2B0092F10A00300EF01C /* KRWKFSManager.swift */; };
 		3DA2F0182F10A00500EF02 /* ToastController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DA2F0192F10A00500EF02 /* ToastController.swift */; };
@@ -360,6 +361,8 @@
 		3DA2B0022F10A00300EF01C /* exploit.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = exploit.m; sourceTree = "<group>"; };
 		3DA2B0032F10A00300EF01C /* kfs.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = kfs.h; sourceTree = "<group>"; };
 		3DA2B0042F10A00300EF01C /* kfs.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = kfs.m; sourceTree = "<group>"; };
+		3DA2B1012F10A00300EF01C /* terminus_backend.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = terminus_backend.h; sourceTree = "<group>"; };
+		3DA2B1022F10A00300EF01C /* terminus_backend.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = terminus_backend.m; sourceTree = "<group>"; };
 		3DA2B0082F10A00300EF01C /* KRWExploitManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KRWExploitManager.swift; sourceTree = "<group>"; };
 		3DA2B0092F10A00300EF01C /* KRWKFSManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KRWKFSManager.swift; sourceTree = "<group>"; };
 		3DA2F0192F10A00500EF02 /* ToastController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToastController.swift; sourceTree = "<group>"; };
@@ -780,6 +783,8 @@
 				3DA2B0022F10A00300EF01C /* exploit.m */,
 				3DA2B0032F10A00300EF01C /* kfs.h */,
 				3DA2B0042F10A00300EF01C /* kfs.m */,
+				3DA2B1012F10A00300EF01C /* terminus_backend.h */,
+				3DA2B1022F10A00300EF01C /* terminus_backend.m */,
 				3DA2B0082F10A00300EF01C /* KRWExploitManager.swift */,
 				3DA2B0092F10A00300EF01C /* KRWKFSManager.swift */,
 			);
@@ -1171,6 +1176,7 @@
 				3DBF9D342AAF08B10094E386 /* ContextMenu++.swift in Sources */,
 				3DA2B0052F10A00300EF01C /* exploit.m in Sources */,
 				3DA2B0062F10A00300EF01C /* kfs.m in Sources */,
+				3DA2B1032F10A00300EF01C /* terminus_backend.m in Sources */,
 				3DA2B00A2F10A00300EF01C /* KRWExploitManager.swift in Sources */,
 				3DA2B00B2F10A00300EF01C /* KRWKFSManager.swift in Sources */,
 				3D5EDE732AB235D200718535 /* SmoothSheet.swift in Sources */,
